@@ -1,26 +1,26 @@
 {
   "format": 1,
   "restore": {
-    "/Users/michael/RiderProjects/GroupProject/GroupProject/GroupProject.csproj": {}
+    "C:\\Users\\joann\\RiderProjects\\GroupProject\\GroupProject\\GroupProject.csproj": {}
   },
   "projects": {
-    "/Users/michael/RiderProjects/GroupProject/GroupProject/GroupProject.csproj": {
+    "C:\\Users\\joann\\RiderProjects\\GroupProject\\GroupProject\\GroupProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/michael/RiderProjects/GroupProject/GroupProject/GroupProject.csproj",
+        "projectUniqueName": "C:\\Users\\joann\\RiderProjects\\GroupProject\\GroupProject\\GroupProject.csproj",
         "projectName": "GroupProject",
-        "projectPath": "/Users/michael/RiderProjects/GroupProject/GroupProject/GroupProject.csproj",
-        "packagesPath": "/Users/michael/.nuget/packages/",
-        "outputPath": "/Users/michael/RiderProjects/GroupProject/GroupProject/obj/",
+        "projectPath": "C:\\Users\\joann\\RiderProjects\\GroupProject\\GroupProject\\GroupProject.csproj",
+        "packagesPath": "C:\\Users\\joann\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\joann\\RiderProjects\\GroupProject\\GroupProject\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/michael/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\joann\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
-          "/usr/local/share/dotnet/library-packs": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net9.0": {
@@ -54,6 +54,10 @@
               "version": "[9.0.13, )"
             },
             "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.13, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[9.0.13, )"
             },
@@ -91,7 +95,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
