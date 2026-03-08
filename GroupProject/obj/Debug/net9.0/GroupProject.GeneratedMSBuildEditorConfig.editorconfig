@@ -15,111 +15,69 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
 build_property.RootNamespace = GroupProject
 build_property.RootNamespace = GroupProject
-build_property.ProjectDir = /Users/michael/RiderProjects/GroupProject/GroupProject/
+build_property.ProjectDir = C:\Users\joann\RiderProjects\GroupProject\GroupProject\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = /Users/michael/RiderProjects/GroupProject/GroupProject
+build_property.MSBuildProjectDirectory = C:\Users\joann\RiderProjects\GroupProject\GroupProject
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/Account/ForgotPassword.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9Gb3Jnb3RQYXNzd29yZC5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/Account/Login.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/Account/Logout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9Mb2dvdXQuY3NodG1s
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Scooter/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Nvb3RlclxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/Account/Register.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9SZWdpc3Rlci5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Scooter/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Nvb3RlclxEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/Account/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9fVmlld0ltcG9ydHMuY3NodG1s
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Scooter/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Nvb3RlclxEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Scooter/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Nvb3RlclxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Scooter/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Nvb3RlclxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Areas/Identity/Pages/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Users/michael/Views/Shared/_LoginPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = VXNlcnMvbWljaGFlbC9WaWV3cy9TaGFyZWQvX0xvZ2luUGFydGlhbC5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Users/michael/Views/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = VXNlcnMvbWljaGFlbC9WaWV3cy9fVmlld0ltcG9ydHMuY3NodG1s
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Users/michael/Views/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = VXNlcnMvbWljaGFlbC9WaWV3cy9fVmlld1N0YXJ0LmNzaHRtbA==
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Home/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Home/Privacy.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Scooter/Create.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2Nvb3Rlci9DcmVhdGUuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Scooter/Delete.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2Nvb3Rlci9EZWxldGUuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Scooter/Details.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2Nvb3Rlci9EZXRhaWxzLmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Scooter/Edit.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2Nvb3Rlci9FZGl0LmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Scooter/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2Nvb3Rlci9JbmRleC5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Shared/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Shared/_LoginPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Mb2dpblBhcnRpYWwuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Shared/_ValidationScriptsPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/michael/RiderProjects/GroupProject/GroupProject/Views/Shared/_Layout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = b-sbcd90211x
+[C:/Users/joann/RiderProjects/GroupProject/GroupProject/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-wua7j58f3i
