@@ -1,12 +1,19 @@
 using GroupProject.Models;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity;
 
 var builder = WebApplication.CreateBuilder(args);
+//var connectionString = builder.Configuration.GetConnectionString("Identity2DbContextConnection") ?? throw new InvalidOperationException("Connection string 'Identity2DbContextConnection' not found.");;
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+builder.Services.AddRazorPages();
+
 builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlite("Data Source=ScooterRentals.sqlite"));
+
+builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = false).AddEntityFrameworkStores<Identity2DbContext>();
+builder.Services.AddDbContext<Identity2DbContext>(options => options.UseSqlite("Data Source=Users.sqlite"));
 
 var app = builder.Build();
 
@@ -29,6 +36,6 @@ app.MapControllerRoute(
         name: "default",
         pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
-
+app.MapRazorPages();
 
 app.Run();
