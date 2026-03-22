@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using GroupProject.Models;
+using GroupProject.ViewModels;
 
 namespace GroupProject.Controllers
 {
@@ -151,6 +152,17 @@ namespace GroupProject.Controllers
         private bool ScooterExists(int id)
         {
             return _context.Scooters.Any(e => e.Id == id);
+        }
+        
+        public async Task<IActionResult> Rent(int? id)
+        {
+            RentalViewModel viewModel = new RentalViewModel();
+            viewModel.ScooterObj = await _context.Scooters.FindAsync(id);
+            viewModel.UserId = 0;
+            viewModel.RentalId = -1;
+            viewModel.RentalObj = await _context.Rentals.FindAsync(viewModel.RentalId);
+
+            return View(viewModel);
         }
     }
 }

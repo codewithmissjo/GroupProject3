@@ -1,0 +1,17 @@
+@model GroupProject.ViewModels.RentalViewModel
+
+@{
+    ViewData["Title"] = "Rent";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<p>@Model.ScooterObj.Id</p>
+<p>@Model.UserId</p>
+<p>@Model.RentalId</p>
+
+<form>
+    <label>Starting Date</label>
+    <input type="text"/>
+    <label>End Date</label>
+    <input type="text"/>
+</form>
