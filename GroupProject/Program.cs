@@ -12,10 +12,18 @@ builder.Services.AddRazorPages();
 
 builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlite("Data Source=ScooterRentals.sqlite"));
 
-builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = false).AddEntityFrameworkStores<Identity2DbContext>();
+builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = false).AddRoles<IdentityRole>().AddEntityFrameworkStores<Identity2DbContext>();
 builder.Services.AddDbContext<Identity2DbContext>(options => options.UseSqlite("Data Source=Users.sqlite"));
 
 var app = builder.Build();
+
+// Seed the KioskWorker role
+using (var scope = app.Services.CreateScope())
+{
+    var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+    if (!await roleManager.RoleExistsAsync("KioskWorker"))
+        await roleManager.CreateAsync(new IdentityRole("KioskWorker"));
+}
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())

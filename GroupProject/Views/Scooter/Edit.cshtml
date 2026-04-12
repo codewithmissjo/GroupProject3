@@ -26,7 +26,13 @@
             </div>
             <div class="form-group">
                 <label asp-for="RentalStatus" class="control-label"></label>
-                <input asp-for="RentalStatus" class="form-control" />
+                <select asp-for="RentalStatus" class="form-control">
+                    <option value="Available">Available</option>
+                    <option value="Rented">Rented</option>
+                    <option value="Broken">Broken</option>
+                    <option value="Missing">Missing</option>
+                    <option value="Returned">Returned</option>
+                </select>
                 <span asp-validation-for="RentalStatus" class="text-danger"></span>
             </div>
             <div class="form-group">

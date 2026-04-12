@@ -1,0 +1,48 @@
+@model IEnumerable<GroupProject.Models.Rental>
+
+@{
+    ViewData["Title"] = "My Rentals";
+}
+
+<h1>My Rentals</h1>
+<hr />
+
+@if (!Model.Any())
+{
+    <p class="text-muted">You have no rentals yet. <a asp-controller="Scooter" asp-action="Index">Browse available scooters.</a></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Scooter</th>
+            <th>Rented On</th>
+            <th>Return By</th>
+            <th>Notes</th>
+            <th>Status</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ScooterName</td>
+                <td>@item.DateRented</td>
+                <td>@item.RentExpirationDate</td>
+                <td>@item.Notes</td>
+                <td>
+                    @if (item.IsComplete == true)
+                    {
+                        <span class="badge bg-secondary">Returned</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

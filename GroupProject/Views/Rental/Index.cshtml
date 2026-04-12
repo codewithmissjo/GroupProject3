@@ -1,0 +1,56 @@
+@model IEnumerable<GroupProject.Models.Rental>
+
+@{
+    ViewData["Title"] = "All Rentals";
+}
+
+<h1>All Rentals</h1>
+<hr />
+
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>Rental ID</th>
+        <th>Scooter</th>
+        <th>User ID</th>
+        <th>Date Rented</th>
+        <th>Return By</th>
+        <th>Notes</th>
+        <th>Status</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr class="@(item.IsComplete == true ? "table-secondary" : "")">
+            <td>@item.Id</td>
+            <td>@item.ScooterName (ID: @item.ScooterId)</td>
+            <td>@item.UserId</td>
+            <td>@item.DateRented</td>
+            <td>@item.RentExpirationDate</td>
+            <td>@item.Notes</td>
+            <td>
+                @if (item.IsComplete == true)
+                {
+                    <span class="badge bg-secondary">Completed</span>
+                }
+                else
+                {
+                    <span class="badge bg-success">Active</span>
+                }
+            </td>
+            <td>
+                @if (item.IsComplete != true)
+                {
+                    <a asp-action="Complete" asp-route-id="@item.Id"
+                       class="btn btn-sm btn-warning"
+                       onclick="return confirm('Mark this rental as complete?')">
+                        Mark Complete
+                    </a>
+                }
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

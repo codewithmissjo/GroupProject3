@@ -6,7 +6,6 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using GroupProject.Models;
-using GroupProject.ViewModels;
 
 namespace GroupProject.Controllers
 {
@@ -156,13 +155,40 @@ namespace GroupProject.Controllers
         
         public async Task<IActionResult> Rent(int? id)
         {
-            RentalViewModel viewModel = new RentalViewModel();
-            viewModel.ScooterObj = await _context.Scooters.FindAsync(id);
-            viewModel.UserId = 0;
-            viewModel.RentalId = -1;
-            viewModel.RentalObj = await _context.Rentals.FindAsync(viewModel.RentalId);
+            var scooter = await _context.Scooters.FindAsync(id);
+            if (scooter == null) return NotFound();
+            return View(scooter);
+        }
+        
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Rent(int ScooterId, string StartDate, string EndDate, string? Notes)
+        {
+            var scooter = await _context.Scooters.FindAsync(ScooterId);
+            if (scooter == null || scooter.RentalStatus != "Available")
+                return NotFound();
 
-            return View(viewModel);
+            var userId = User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value;
+            if (userId == null) return Unauthorized();
+
+            var rental = new Rental
+            {
+                ScooterId = ScooterId,
+                UserId = userId,
+                DateRented = StartDate,
+                RentExpirationDate = EndDate,
+                Notes = Notes,
+                IsComplete = false,
+                ScooterName = $"{scooter.Color} Scooter"
+            };
+
+            scooter.RentalStatus = "Rented";
+
+            _context.Rentals.Add(rental);
+            _context.Update(scooter);
+            await _context.SaveChangesAsync();
+
+            return RedirectToAction("MyRentals", "Rental");
         }
     }
 }
